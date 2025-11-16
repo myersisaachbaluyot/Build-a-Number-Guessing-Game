@@ -60,3 +60,4 @@ do
     break
   fi
 done
+# Added integer validation
